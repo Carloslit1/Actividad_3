@@ -1,4 +1,5 @@
 # Actividad_3
+eje1
 Ejercicio: Recursión directa: la serie de Fibonacci
 Ejercicio: Calcular el número de Fibonacci enésimo usando la recursión.
 Paquete: src.recursión
@@ -29,7 +30,7 @@ Se presenta la serie y el valor de fib(n).
 
 
 
-rAct_Rec_2 – Suma de subconjuntos
+Eje2 – Suma de subconjuntos
 Acción: Retroceso y recursividad
  Práctica de ED: Comprobar si hay un subconjunto cuya suma sea igual a un número objetivo.
  Paquete: src.recurssion
@@ -66,7 +67,7 @@ Pide la suma objetivo.
 Imprime si existe un subconjunto que la cumple y muestra uno
 
 
- Act_Rec_3 – Sudoku implementado con Backtracking
+ eje3 – Sudoku implementado con Backtracking
 
 Actividad: Algoritmo de retroceso
 Ejercicio: Llenar los espacios vacíos y resolver un Sudoku usando recursión.
@@ -96,7 +97,7 @@ Utiliza la recursividad para comprobar los números entre 1 y 9.
 
 Si una alternativa no tiene éxito, retrocede (backtracking).
 
-Finalmente, señala que no ha sido posible resolverlo o imprime el tablero resuelto.
+Señala que no ha sido posible resolverlo o imprime el tablero resuelto.
 
 
 
